@@ -1,17 +1,21 @@
 # Roadmap
 
-**Status: genesis.** Nothing is implemented: no code, no stack, no release.
-This roadmap is indicative. The phases, their order and their names may be
-revised after the genesis synthesis (P00-D). There are no dates and no promises.
+**Status: genesis closed; P01 not started.** Nothing is implemented: no code,
+no definitive stack, no release. The Genesis synthesis is accepted
+([docs/genesis/P00-D.md](docs/genesis/P00-D.md)) and the first experiment is
+defined but on HOLD ([docs/experiments/E01.md](docs/experiments/E01.md)).
+This roadmap is indicative. The phases, their order and their names may still
+be revised. There are no dates and no promises.
 
 A phase is "done" only when its qualification gate is met. Gates below are
-**proposed criteria**, not executed tests, and none has been evaluated yet.
+criteria, not executed tests. The P00 gate is recorded as met at the documentary
+level; no later gate has been evaluated.
 
 ## Phase overview
 
 | Phase | Theme | Status |
 |---|---|---|
-| P00 | Genesis | In progress - P00-A produced, P00-B/C/D not launched |
+| P00 | Genesis | **Closed** - P00-A/B/C/D produced and accepted; E01 defined and on HOLD |
 | P01 | Observer | Not started |
 | P02 | Understand | Not started |
 | P03 | Suggest | Not started |
@@ -30,16 +34,22 @@ Documentation and decisions only. No application code.
 
 - **P00-A - Capitalization.** Produce the founding documents from the
   consolidated mandate, classify statements, challenge fragile orientations.
-  Status: produced, on hold for cross-review.
-- **P00-B - Independent blind consultation.** Not launched in this mission. The
-  exact protocol is a matter for the project, and its conclusions must not be
-  pre-empted.
-- **P00-C - State of the art.** Not launched in this mission. No claim about
-  prior art is made in the current documents.
-- **P00-D - Synthesis and decisions.** Not launched in this mission. Converts
-  hypotheses into decisions, records them, and reconciles P00-A/B/C.
+  Status: produced, qualified PASS with one non-blocking reserve, closed
+  ([docs/genesis/P00-A-qualification.md](docs/genesis/P00-A-qualification.md)).
+- **P00-B - Independent blind consultation.** Status: produced and reviewed -
+  documentary PASS. Its contributions are synthesized in P00-D.
+- **P00-C - State of the art.** Status: produced - targeted state of the art,
+  documentary PASS with reserves. Its external sources are not re-verified in
+  this repository.
+- **P00-D - Synthesis and decisions.** Status: produced and accepted at
+  P00-D-CLOSE ([docs/genesis/P00-D.md](docs/genesis/P00-D.md)). It reconciles
+  P00-A/B/C and defines E01
+  ([docs/experiments/E01.md](docs/experiments/E01.md)), which remains HOLD.
 
-### Inputs waiting for P00-D
+### Inputs from the P00-A review (consumed by P00-D)
+
+The list below is preserved as history. All six items were examined in P00-D;
+the dispositions are in [docs/genesis/P00-D.md](docs/genesis/P00-D.md).
 
 Recorded from the independent P00-A review, without decision:
 
@@ -53,14 +63,21 @@ Recorded from the independent P00-A review, without decision:
 - examine whether a read-only agentic consultation interface should be
   delivered earlier than P06.
 
-**Exit gate for P00 (proposed):** the founding documents are consistent; every
+**Exit gate for P00:** the founding documents are consistent; every
 architectural hypothesis is either decided, parked with a criterion, or
 rejected with a reason; stack criteria (not a stack) are agreed; no open
-contradiction remains between documents.
+contradiction remains between documents. **Recorded as met at the documentary
+level at P00-D-CLOSE** (see P00-D §9 of the genesis record). E01 execution is
+outside this gate and remains on HOLD.
 
 ## P01 - Observer
 
 Goal: see and remember, without touching anything.
+
+P01 remains distinct from E01. E01's approved synthetic mutations do not
+qualify P01's read-only gate; P01 must be qualified independently on synthetic
+watched spaces. E01 is a qualification instrument defined in
+[docs/experiments/E01.md](docs/experiments/E01.md), on HOLD.
 
 Scope:
 
@@ -179,9 +196,10 @@ opened by default.
 Main risks: model licensing and size; embedding leakage; MCP injection;
 scope creep.
 
-**Sequencing note (for P00-D):** grouping MCP with P06 is the current indicative
-order, not a decision. A read-only agentic consultation interface could be
-examined earlier; this is recorded for P00-D and nothing is implemented here.
+**Sequencing note (consumed by P00-D):** grouping MCP with P06 remains the
+indicative order. No MCP server is in E01. An earlier read-only agentic
+interface is deferred until a real client need appears
+([docs/genesis/P00-D.md](docs/genesis/P00-D.md), D10).
 
 ## Cross-cutting tracks
 

@@ -15,17 +15,20 @@ an agent.
 
 ## Status
 
-**Genesis - documentation only.** This repository currently contains founding
-documents, not software:
+**Genesis closed - documentation only.** P00-D was accepted at P00-D-CLOSE
+([docs/genesis/P00-D.md](docs/genesis/P00-D.md)). This repository contains
+founding documents and the definition of the first experiment, not software:
 
 - no application code, build system, package or installer;
 - no release and no supported version;
-- no technology stack has been chosen;
-- nothing described in these documents is implemented.
+- no definitive technology stack: Rust is retained for the E01 experiment only
+  ([docs/experiments/E01.md](docs/experiments/E01.md));
+- nothing described in these documents is implemented; E01 remains on HOLD.
 
 Statements are labeled as requirements, hypotheses, candidates, open questions
 or not-implemented capabilities. The classification ledger lives in
-[docs/genesis/P00-A.md](docs/genesis/P00-A.md).
+[docs/genesis/P00-A.md](docs/genesis/P00-A.md), with the closing dispositions in
+[docs/genesis/P00-D.md](docs/genesis/P00-D.md).
 
 ## What NESTOR aims to be
 
@@ -89,6 +92,8 @@ Intended properties (requirements, not implemented features):
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute during genesis |
 | [AGENTS.md](AGENTS.md) | Rules for AI agents working in this repository |
 | [docs/genesis/P00-A.md](docs/genesis/P00-A.md) | Genesis record: capitalization, challenges, open questions |
+| [docs/genesis/P00-D.md](docs/genesis/P00-D.md) | Genesis synthesis, decisions, C1 cross-review |
+| [docs/experiments/E01.md](docs/experiments/E01.md) | E01 experiment mandate (HOLD, not executed) |
 
 ## License
 
